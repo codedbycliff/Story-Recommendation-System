@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Story Recommendation System</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- HEADER -->
+    <!-- ================================================= -->
+
+    <header>
+
+        <div class="header-content">
+
+            <h1>
+                📚 StoryRec
+            </h1>
+
+            <p>
+                AI-Powered Story Recommendation System
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================================================= -->
+    <!-- MAIN -->
+    <!-- ================================================= -->
+
+    <main>
+
+        <section class="hero">
+
+            <h2>
+                Discover Your Next Story
+            </h2>
+
+            <p>
+                Get personalized story recommendations
+                using SBERT semantic similarity and
+                LightGBM Learning-to-Rank.
+            </p>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- SEARCH -->
+        <!-- ================================================= -->
+
+        <section class="search-box">
+
+            <label for="userId">
+                User ID
+            </label>
+
+            <div class="search-row">
+
+                <input
+                    type="text"
+                    id="userId"
+                    placeholder="Enter user ID"
+                    value="user001"
+                >
+
+                <button
+                    onclick="getRecommendations()"
+                >
+                    Get Recommendations
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- STATUS -->
+        <!-- ================================================= -->
+
+        <div
+            id="loading"
+            class="loading hidden"
+        >
+            Generating personalized recommendations...
+        </div>
+
+
+        <div
+            id="error"
+            class="error hidden"
+        ></div>
+
+
+        <!-- ================================================= -->
+        <!-- RESULTS -->
+        <!-- ================================================= -->
+
+        <section>
+
+            <div class="results-header">
+
+                <h2>
+                    Recommended Stories
+                </h2>
+
+                <span id="resultCount"></span>
+
+            </div>
+
+
+            <div
+                id="recommendations"
+                class="recommendations"
+            ></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================================================= -->
+    <!-- FOOTER -->
+    <!-- ================================================= -->
+
+    <footer>
+
+        <p>
+            StoryRec — SBERT + LightGBM Recommendation Engine
+        </p>
+
+    </footer>
+
+
+    <script src="script_new.js"></script>
+
+</body>
+
+</html>

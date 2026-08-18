@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Story Reader — StoryRec</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- HEADER -->
+    <!-- ================================================= -->
+
+    <header>
+
+        <div class="header-content">
+
+            <h1>
+                📚 StoryRec
+            </h1>
+
+            <p>
+                AI-Powered Story Recommendation System
+            </p>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================================================= -->
+    <!-- MAIN -->
+    <!-- ================================================= -->
+
+    <main>
+
+        <div class="reader-navigation">
+
+            <button
+                onclick="goBack()"
+                class="back-button"
+            >
+                ← Back to Recommendations
+            </button>
+
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- LOADING -->
+        <!-- ================================================= -->
+
+        <div
+            id="storyLoading"
+            class="loading"
+        >
+            Loading story...
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- ERROR -->
+        <!-- ================================================= -->
+
+        <div
+            id="storyError"
+            class="error hidden"
+        ></div>
+
+
+        <!-- ================================================= -->
+        <!-- STORY -->
+        <!-- ================================================= -->
+
+        <article
+            id="storyReader"
+            class="story-reader hidden"
+        >
+
+            <div class="reader-header">
+
+                <div
+                    id="storyCategory"
+                    class="story-category"
+                ></div>
+
+
+                <h2
+                    id="storyTitle"
+                    class="reader-title"
+                ></h2>
+
+
+                <p
+                    id="storyAuthor"
+                    class="reader-author"
+                ></p>
+
+            </div>
+
+
+            <!-- ================================================= -->
+<!-- READING PROGRESS -->
+<!-- ================================================= -->
+
+<div class="reading-progress-container">
+
+    <div class="reading-progress-header">
+
+        <span>
+            Reading Progress
+        </span>
+
+        <span
+            id="readingProgressText"
+        >
+            0%
+        </span>
+
+    </div>
+
+
+    <div class="reading-progress-track">
+
+        <div
+            id="readingProgressBar"
+            class="reading-progress-bar"
+        ></div>
+
+    </div>
+
+</div>
+
+
+<!-- ================================================= -->
+<!-- STORY CONTENT -->
+<!-- ================================================= -->
+
+<div
+    id="storyContent"
+    class="story-content"
+></div>
+
+
+            <!-- ================================================= -->
+            <!-- COMPLETION -->
+            <!-- ================================================= -->
+
+            <div class="completion-section">
+
+                <h3>
+                    Finished reading?
+                </h3>
+
+                <p>
+                    Mark this story as completed
+                    when you finish reading it.
+                </p>
+
+                <button
+                    id="completeButton"
+                    class="complete-button"
+                    onclick="markComplete()"
+                >
+                    ✓ Mark as Complete
+                </button>
+
+            </div>
+
+        </article>
+
+    </main>
+
+
+    <!-- ================================================= -->
+    <!-- FOOTER -->
+    <!-- ================================================= -->
+
+    <footer>
+
+        <p>
+            StoryRec — SBERT + LightGBM Recommendation Engine
+        </p>
+
+    </footer>
+
+
+    <script src="story.js"></script>
+
+</body>
+
+</html>

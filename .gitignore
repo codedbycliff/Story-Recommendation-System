@@ -1,0 +1,34 @@
+.venv/
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+*/__pycache__/
+.DS_Store
+*.pyc
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.log
+
+# Extracted story dataset
+extracted/
+
+# Old model/training artifacts
+models/lightgbm_ltr_model.pkl
+models/ltr_feature_config.pkl
+models/ltr_training_data.pkl
+models/ltr_training_features.pkl
+

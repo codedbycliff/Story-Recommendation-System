@@ -1,0 +1,891 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    background: #f5f7fb;
+
+    color: #1f2937;
+
+    min-height: 100vh;
+}
+
+
+/* ================================================= */
+/* HEADER */
+/* ================================================= */
+
+header {
+
+    background: #111827;
+
+    color: white;
+
+    padding: 30px 20px;
+
+}
+
+
+.header-content {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+
+header h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+
+}
+
+
+header p {
+
+    color: #cbd5e1;
+
+}
+
+
+/* ================================================= */
+/* MAIN */
+/* ================================================= */
+
+main {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 40px 20px;
+
+}
+
+
+/* ================================================= */
+/* HERO */
+/* ================================================= */
+
+.hero {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+
+.hero h2 {
+
+    font-size: 36px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.hero p {
+
+    max-width: 700px;
+
+    margin: auto;
+
+    color: #64748b;
+
+    line-height: 1.6;
+
+}
+
+
+/* ================================================= */
+/* SEARCH BOX */
+/* ================================================= */
+
+.search-box {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+
+    margin-bottom: 35px;
+
+}
+
+
+.search-box label {
+
+    display: block;
+
+    font-weight: 600;
+
+    margin-bottom: 10px;
+
+}
+
+
+.search-row {
+
+    display: flex;
+
+    gap: 12px;
+
+}
+
+
+.search-row input {
+
+    flex: 1;
+
+    padding: 13px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+}
+
+
+.search-row button {
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 13px 22px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+}
+
+
+.search-row button:hover {
+
+    background: #1d4ed8;
+
+}
+
+
+/* ================================================= */
+/* RESULTS HEADER */
+/* ================================================= */
+
+.results-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+.results-header h2 {
+
+    font-size: 25px;
+
+}
+
+
+#resultCount {
+
+    color: #64748b;
+
+}
+
+
+/* ================================================= */
+/* RECOMMENDATIONS */
+/* ================================================= */
+
+.recommendations {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(280px, 1fr)
+        );
+
+    gap: 20px;
+
+}
+
+
+.story-card {
+
+    background: white;
+
+    padding: 22px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.07);
+
+    transition:
+        transform 0.2s ease;
+
+}
+
+
+.story-card:hover {
+
+    transform: translateY(-4px);
+
+}
+
+
+.story-number {
+
+    color: #2563eb;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+}
+
+
+.story-title {
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+}
+
+
+.story-author {
+
+    color: #475569;
+
+    margin-bottom: 12px;
+
+}
+
+
+.story-category {
+
+    display: inline-block;
+
+    background: #e0e7ff;
+
+    color: #3730a3;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.story-score {
+
+    border-top: 1px solid #e2e8f0;
+
+    padding-top: 12px;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+}
+
+
+.story-score strong {
+
+    color: #111827;
+
+}
+
+
+/* ================================================= */
+/* LOADING */
+/* ================================================= */
+
+.loading {
+
+    text-align: center;
+
+    padding: 20px;
+
+    color: #2563eb;
+
+    font-weight: 600;
+
+}
+
+
+/* ================================================= */
+/* ERROR */
+/* ================================================= */
+
+.error {
+
+    background: #fee2e2;
+
+    color: #991b1b;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ================================================= */
+/* HIDDEN */
+/* ================================================= */
+
+.hidden {
+
+    display: none;
+
+}
+
+
+/* ================================================= */
+/* FOOTER */
+/* ================================================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+}
+
+
+/* ================================================= */
+/* MOBILE */
+/* ================================================= */
+
+@media (max-width: 700px) {
+
+    .search-row {
+
+        flex-direction: column;
+
+    }
+
+
+    .hero h2 {
+
+        font-size: 28px;
+
+    }
+
+}
+
+/* ================================================= */
+/* INTERACTION BUTTONS */
+/* ================================================= */
+
+.interaction-buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+
+.interaction-buttons button {
+
+    border: none;
+
+    padding: 9px 15px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition:
+        0.2s ease;
+
+}
+
+
+.interaction-buttons button:disabled {
+
+    cursor: default;
+
+    opacity: 0.8;
+
+}
+
+
+/* ================================================= */
+/* READ BUTTON */
+/* ================================================= */
+
+.read-button {
+
+    background: #2563eb;
+
+    color: white;
+
+}
+
+
+.read-button:hover {
+
+    background: #1d4ed8;
+
+}
+
+
+/* ================================================= */
+/* SUCCESS READ */
+/* ================================================= */
+
+.success-button {
+
+    background: #16a34a !important;
+
+    color: white !important;
+
+}
+
+
+/* ================================================= */
+/* LIKE BUTTON */
+/* ================================================= */
+
+.like-button {
+
+    background: #f1f5f9;
+
+    color: #334155;
+
+}
+
+
+.like-button:hover {
+
+    background: #e2e8f0;
+
+}
+
+
+/* ================================================= */
+/* LIKED BUTTON */
+/* ================================================= */
+
+.liked-button {
+
+    background: #fee2e2 !important;
+
+    color: #dc2626 !important;
+
+}
+
+
+/* ================================================= */
+/* RATING */
+/* ================================================= */
+
+.rating-section {
+
+    margin-top: 18px;
+
+}
+
+
+.rating-label {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 5px;
+
+    color: #475569;
+
+}
+
+
+.stars {
+
+    display: flex;
+
+    gap: 2px;
+
+}
+
+
+.stars button {
+
+    border: none;
+
+    background: transparent;
+
+    color: #94a3b8;
+
+    font-size: 27px;
+
+    cursor: pointer;
+
+    padding: 0 2px;
+
+    transition:
+        transform 0.15s ease,
+        color 0.15s ease;
+
+}
+
+
+.stars button:hover {
+
+    color: #f59e0b;
+
+    transform:
+        scale(1.15);
+
+}
+
+
+.stars .selected-star {
+
+    color: #f59e0b;
+
+}
+
+/* ================================================= */
+/* STORY READER */
+/* ================================================= */
+
+.reader-navigation {
+
+    margin-bottom: 25px;
+
+}
+
+
+.back-button {
+
+    background: transparent;
+
+    border: none;
+
+    color: #2563eb;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    padding: 5px 0;
+
+}
+
+
+.back-button:hover {
+
+    color: #1d4ed8;
+
+}
+
+
+/* ================================================= */
+/* READER CONTAINER */
+/* ================================================= */
+
+.story-reader {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    background: white;
+
+    padding: 45px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 4px 20px
+        rgba(0, 0, 0, 0.08);
+
+}
+
+
+/* ================================================= */
+/* READER HEADER */
+/* ================================================= */
+
+.reader-header {
+
+    text-align: center;
+
+    padding-bottom: 30px;
+
+    border-bottom:
+        1px solid #e2e8f0;
+
+}
+
+
+.reader-title {
+
+    font-size: 36px;
+
+    line-height: 1.25;
+
+    margin: 15px 0;
+
+    color: #111827;
+
+}
+
+
+.reader-author {
+
+    color: #64748b;
+
+    font-size: 17px;
+
+}
+
+
+/* ================================================= */
+/* STORY CONTENT */
+/* ================================================= */
+
+.story-content {
+
+    margin-top: 35px;
+
+    font-size: 17px;
+
+    line-height: 1.9;
+
+    color: #334155;
+
+    white-space: pre-wrap;
+
+}
+
+
+/* ================================================= */
+/* COMPLETION */
+/* ================================================= */
+
+.completion-section {
+
+    margin-top: 45px;
+
+    padding-top: 25px;
+
+    border-top:
+        1px solid #e2e8f0;
+
+    text-align: center;
+
+}
+
+
+.completion-section h3 {
+
+    margin-bottom: 8px;
+
+}
+
+
+.completion-section p {
+
+    color: #64748b;
+
+    margin-bottom: 18px;
+
+}
+
+
+.complete-button {
+
+    background: #16a34a;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+}
+
+
+.complete-button:hover {
+
+    background: #15803d;
+
+}
+
+
+.complete-button:disabled {
+
+    cursor: default;
+
+    opacity: 0.85;
+
+}
+
+
+.completed-button {
+
+    background: #15803d;
+
+}
+
+
+/* ================================================= */
+/* MOBILE READER */
+/* ================================================= */
+
+@media (max-width: 700px) {
+
+    .story-reader {
+
+        padding: 25px;
+
+    }
+
+
+    .reader-title {
+
+        font-size: 28px;
+
+    }
+
+
+    .story-content {
+
+        font-size: 16px;
+
+        line-height: 1.8;
+
+    }
+
+}
+
+/* ================================================= */
+/* READING PROGRESS */
+/* ================================================= */
+
+.reading-progress-container {
+
+    margin-top: 25px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.reading-progress-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #475569;
+
+}
+
+
+.reading-progress-track {
+
+    width: 100%;
+
+    height: 8px;
+
+    background: #e2e8f0;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+}
+
+
+.reading-progress-bar {
+
+    width: 0%;
+
+    height: 100%;
+
+    background: #2563eb;
+
+    border-radius: 20px;
+
+    transition:
+        width 0.25s ease;
+
+}
